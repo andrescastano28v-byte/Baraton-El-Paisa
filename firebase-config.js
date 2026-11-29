@@ -1,1 +1,1 @@
-window.FIREBASE_CONFIG={apiKey:"PEGA_AQUI",authDomain:"PEGA_AQUI",projectId:"PEGA_AQUI",appId:"PEGA_AQUI"};
+window.FIREBASE_CONFIG={apiKey:"AIzaSyCnzEv9Thr0Levq56kHloBtxO3dxIIavO0",authDomain:"baraton-el-paisa.firebaseapp.com",projectId:"baraton-el-paisa",appId:"1:1074479210350:web:a64950322819de825deb7f"};
